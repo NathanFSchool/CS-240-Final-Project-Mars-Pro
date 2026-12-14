@@ -1,0 +1,17 @@
+<html><body style="font-family:sans-serif;margin:10px">
+<h1>MARS Pro Guide</h1>
+<p>Open <b>examples/FizzBuzz.asm</b> from the File menu. The strip below your editor checks your work after a short pause.</p>
+<h2>Find and fix an error</h2>
+<p>In FizzBuzz, replace the first <code>addi</code> with <code>adid</code> and pause without typing a space. Click the error to select the instruction. Choose <b>Use addi</b> to fix it. If several fixes fit, use the drop-down. The original MARS message stays in the list. The syntax editor underlines errors, and the plain editor highlights them.</p>
+<h2>Get help while typing</h2>
+<p>Type <code>adid</code> and press <b>Space</b>. It becomes <code>addi</code>. Try <code>mvoe</code>, <code>sycall</code> or a register typo such as <code>$zreo</code>. A space, comma or closing parenthesis finishes a word. <b>Ctrl+Z</b> undoes a correction. Only a short list of common typos changes automatically.</p>
+<p>Type <code>sysc</code> then <b>Tab</b> for <code>syscall</code>. Try <code>move $t0, $zer</code> for a register, <code>.asc</code> for a directive, or <code>jal Pri</code> in FizzBuzz for labels. With multiple matches use <b>Up/Down</b> and <b>Tab</b> or <b>Enter</b>. <b>Esc</b> dismisses the list. Without a match, Tab uses normal MARS editing.</p>
+<p>At the start of an instruction, complete <code>print_int</code>, <code>print_string</code>, <code>read_int</code> or <code>exit_program</code> with Tab to insert a syscall sequence. For printing, put an integer or a string address in <code>$a0</code> first. Read integer returns its value in <code>$v0</code>.</p>
+<h2>Work with more than one file</h2>
+<p>Save each project file once so it has a path. Use <code>.include</code> or turn on the MARS option to assemble all files in a directory. Open edits take priority over the disk copy when the live checker reads a dependency. Select the main tab to check that program. Click a message for another file to go to its location. A new unnamed tab can be checked by itself.</p>
+<h2>Assemble and Run</h2>
+<p>The toolbar button and the Run menu both offer <b>Assemble and Run</b>. Save when prompted. If other named tabs have edits, you can save them together or cancel. MARS assembles the program and starts it on success. Look in <b>Run I/O</b> for output. Use the usual Step, Go, Reset and breakpoint controls to debug.</p>
+<h2>Options and limits</h2>
+<p><b>Settings &gt; MARS Pro</b> lets you toggle live checking and autocorrect for this session. The checker reports assembler messages. A program can assemble successfully and still compute the wrong answer, loop forever or fail at run time. Tab uses labels from open named tabs and the active tab. After changing an included file, check from the main program's tab.</p>
+<p>Launch <code>Mars4_5.jar</code> directly for regular MARS. To remove the extension, keep your original JAR and your assembly files, then remove the downloaded extension files.</p>
+</body></html>
